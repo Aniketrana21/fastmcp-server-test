@@ -1,20 +1,13 @@
 [project]
-name = "mcp"
+name = "expense-tracker-mcp"
 version = "0.1.0"
-description = "Add your description here"
-readme = "README.md"
-authors = [
-    { name = "ANIKET", email = "ANIKET@LAPTOP-UDLNJS37" }
-]
+description = "Personal Expense Tracker MCP Server"
 requires-python = ">=3.11"
 dependencies = [
     "aiosqlite>=0.22.1",
-    "fastmcp>=2.3.0rc1",
+    "fastmcp>=4.2.10,<5.0.0",
+    "typer>=0.29.5",
 ]
 
-[project.scripts]
-mcp = "mcp:main"
-
-[build-system]
-requires = ["uv_build>=0.14.0,<0.15.0"]
-build-backend = "uv_build"
+[tool.uv]
+package = false
